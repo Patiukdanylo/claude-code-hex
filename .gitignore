@@ -1,0 +1,5 @@
+# Per-project scan caches — contain absolute paths from the machine they ran on
+.cache-colours-*
+.cache-files-*
+__pycache__/
+*.pyc
